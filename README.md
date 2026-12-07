@@ -2,7 +2,7 @@
 
 # Thiago Olímpio.
 
-**Information Systems Student · Brazil**
+**Estudante de Sistemas de Informação · Brasil**
 
 `thiago.olimpio`
 
@@ -10,39 +10,39 @@
 
 ---
 
-### about
+### sobre
 
-I'm an Information Systems student interested in software development, technology and building personal projects.
+Estudante de Sistemas de Informação, interessado em desenvolvimento de software, tecnologia e criação de projetos pessoais.
 
-I enjoy exploring different technologies, learning how things work and turning ideas into functional projects.
+Gosto de explorar diferentes tecnologias, entender como as coisas funcionam e transformar ideias em projetos.
 
-### currently exploring
+### explorando atualmente
 
 `Python` · `C#` · `Swift`
 
-### selected projects
+### projetos selecionados
 
 **[Thimer](https://github.com/thiagoeduardoolimpio/thimer)**
 
-A simple Pomodoro timer for macOS, built with Python.
+Um temporizador Pomodoro simples para macOS, desenvolvido em Python.
 
 **[dotListCLI](https://github.com/thiagoeduardoolimpio/dotListCLI)**
 
-A lightweight command-line list manager built with C#.
+Um gerenciador de listas para terminal, desenvolvido com C#.
 
 **[oMapaPerdido](https://github.com/thiagoeduardoolimpio/oMapaPerdido)**
 
-A game development project built with Godot.
+Projeto de desenvolvimento de jogos utilizando Godot.
 
-**[Portfolio](https://pixelpetrecuethiagoolimpio.vercel.app)**
+**[Portfólio](https://pixelpetrecuethiagoolimpio.vercel.app)**
 
-My personal space on the web.
+Meu espaço pessoal na web.
 
 ---
 
 <div align="center">
 
-[GitHub](https://github.com/thiagoeduardoolimpio) · [Portfolio](https://pixelpetrecuethiagoolimpio.vercel.app)
+[GitHub](https://github.com/thiagoeduardoolimpio) · [Portfólio](https://pixelpetrecuethiagoolimpio.vercel.app)
 
 <sub>*"Long story short, I survived."* — Taylor Swift 🤍</sub>
 
