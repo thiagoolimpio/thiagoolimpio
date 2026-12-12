@@ -30,7 +30,7 @@ Um temporizador Pomodoro simples para macOS, desenvolvido em Python.
 
 Um gerenciador de listas para terminal, desenvolvido com C#.
 
-**[oMapaPerdido](https://github.com/thiagoeduardoolimpio/oMapaPerdido)**
+**[Cristalis](https://github.com/thiagoeduardoolimpio/Cristalis)**
 
 Projeto de desenvolvimento de jogos utilizando Godot.
 
